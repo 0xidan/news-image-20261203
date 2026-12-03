@@ -1,5 +1,9 @@
 # The World in One Day — Thursday 3 December 2026
 
+![make.fun bounty](https://make.fun/badge/news-image-20261203.svg)
+![rank](https://make.fun/badge/news-image-20261203/0xidan/news-image-20261203/rank.svg)
+![reward](https://make.fun/badge/news-image-20261203/0xidan/news-image-20261203/reward.svg)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Runtime: Node 22](https://img.shields.io/badge/runtime-Node%2022-blue.svg)
 ![Output: PNG 1024x1024](https://img.shields.io/badge/output-PNG%201024x1024-orange.svg)
